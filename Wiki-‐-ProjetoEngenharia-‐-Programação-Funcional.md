@@ -18,7 +18,7 @@
   * [ ] Electrical
   * [ ] Mechanical 
 
-- Engineering:
+- Tests:
   * [ ] AlgorithmsTests
   * [ ] AllTests
   * [ ] BinaryTreeTests
