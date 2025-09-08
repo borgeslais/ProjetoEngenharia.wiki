@@ -4,12 +4,12 @@
 * [ ] Algorithms _Pedro Paulo_
 * [ ] Calculus _Felipe Cardoso_
 * [ ] DataStructures _Pedro Paulo_
-* [x] Geometry _Lais_
+* [x] Geometry
 * [ ] Interface
 * [ ] LinearAlgebra _Felipe Morotti_
 * [ ] Main
 * [ ] Report
-* [x] Types _Lais_
+* [x] Types
 * [ ] Validation
 
 - Engineering:
@@ -19,15 +19,15 @@
   * [ ] Mechanical 
 
 - Tests:
-  * [ ] AlgorithmsTests
+  * [x] AlgorithmsTests
   * [ ] AllTests
   * [ ] BinaryTreeTests
-  * [ ] CalculusTests
-  * [ ] CivilEngineeringTests
-  * [ ] ElectricalEngineeringTests
-  * [ ] GeometryTests
-  * [ ] LinearAlgebraTests
-  * [ ] MechanicalEngineeringTests
-  * [ ] SortingTreeTests
-  * [ ] ValidationTests
+  * [x] CalculusTests
+  * [x] CivilEngineeringTests
+  * [x] ElectricalEngineeringTests
+  * [x] GeometryTests
+  * [x] LinearAlgebraTests
+  * [x] MechanicalEngineeringTests
+  * [x] SortingTreeTests
+  * [x] ValidationTests
 
