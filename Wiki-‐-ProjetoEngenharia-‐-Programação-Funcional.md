@@ -1,7 +1,7 @@
 
 ## **ProjetoEngenharia**
 
-* [ ] Algorithms _Pedro Paulo_
+* [x] Algorithms _Pedro Paulo_
 * [ ] Calculus _Felipe Cardoso_
 * [ ] DataStructures _Pedro Paulo_
 * [x] Geometry
