@@ -3,7 +3,7 @@
 
 * [x] Algorithms
 * [x] Calculus
-* [ ] DataStructures _Pedro Paulo_
+* [x] DataStructures
 * [x] Geometry
 * [ ] Interface _Felipe Morotti_
 * [x] LinearAlgebra
@@ -13,15 +13,14 @@
 * [ ] Validation
 
 - Engineering:
-  * [ ] All
+  * [x] All
   * [x] Civil _(falta volumeConcreto)_
   * [x] Electrical
   * [x] Mechanical _(falta centroMassaX)_ 
 
 - Tests:
   * [x] AlgorithmsTests
-  * [ ] AllTests
-  * [ ] BinaryTreeTests
+  * [x] AllTests
   * [x] CalculusTests
   * [x] CivilEngineeringTests
   * [x] ElectricalEngineeringTests
