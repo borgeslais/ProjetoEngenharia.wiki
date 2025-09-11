@@ -2,7 +2,7 @@
 ## **ProjetoEngenharia**
 
 * [x] Algorithms
-* [ ] Calculus _Felipe Cardoso_
+* [x] Calculus
 * [ ] DataStructures _Pedro Paulo_
 * [x] Geometry
 * [ ] Interface
@@ -14,9 +14,9 @@
 
 - Engineering:
   * [ ] All
-  * [ ] Civil
-  * [ ] Electrical
-  * [ ] Mechanical 
+  * [x] Civil _(falta volumeConcreto)_
+  * [x] Electrical
+  * [x] Mechanical _(falta centroMassaX)_ 
 
 - Tests:
   * [x] AlgorithmsTests
