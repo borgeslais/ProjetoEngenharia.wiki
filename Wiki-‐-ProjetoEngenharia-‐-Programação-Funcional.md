@@ -6,7 +6,7 @@
 * [ ] DataStructures _Pedro Paulo_
 * [x] Geometry
 * [ ] Interface
-* [ ] LinearAlgebra _Felipe Morotti_
+* [x] LinearAlgebra
 * [ ] Main
 * [ ] Report
 * [x] Types
