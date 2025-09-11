@@ -5,7 +5,7 @@
 * [x] Calculus
 * [ ] DataStructures _Pedro Paulo_
 * [x] Geometry
-* [ ] Interface
+* [ ] Interface _Felipe Morotti_
 * [x] LinearAlgebra
 * [ ] Main
 * [ ] Report
